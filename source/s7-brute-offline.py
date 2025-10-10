@@ -16,6 +16,8 @@ import hmac
 from binascii import hexlify
 try:
     from scapy.all import *
+import utils.transport
+import utils.session
 except ImportError:
     print "please install scapy: http://www.secdev.org/projects/scapy/ "
     sys.exit()
